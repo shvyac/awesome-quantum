@@ -29,8 +29,8 @@
 IBM 主導のオープンソース SDK(Python/Rust/C)。回路・演算子・プリミティブを扱う、最も広く使われている量子 SDK。IBM Quantum の実機には qiskit-ibm-runtime 経由で接続。
 
 - https://www.ibm.com/quantum/qiskit
-- https://github.com/Qiskit/qiskit ![GitHub stars](https://img.shields.io/github/stars/Qiskit/qiskit?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F22-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Qiskit/qiskit?style=flat)
-- https://github.com/Qiskit/qiskit-ibm-runtime ![GitHub stars](https://img.shields.io/github/stars/Qiskit/qiskit-ibm-runtime?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F22-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Qiskit/qiskit-ibm-runtime?style=flat)
+- https://github.com/Qiskit/qiskit ![GitHub stars](https://img.shields.io/github/stars/Qiskit/qiskit?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Qiskit/qiskit?style=flat)
+- https://github.com/Qiskit/qiskit-ibm-runtime ![GitHub stars](https://img.shields.io/github/stars/Qiskit/qiskit-ibm-runtime?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F12-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Qiskit/qiskit-ibm-runtime?style=flat)
 
 ### Cirq
 Google Quantum AI による NISQ 回路向け Python フレームワーク。ゲート・モーメント・デバイス制約を細かく制御できる。
@@ -60,7 +60,7 @@ Q# 言語・リソース見積もり・OpenQASM 対応・Quantum Katas チュー
 ### Amazon Braket SDK
 Amazon Braket 用 Python SDK。複数ベンダーの QPU やマネージドシミュレータで回路・アナログハミルトニアンシミュレーションを実行。
 
-- https://github.com/amazon-braket/amazon-braket-sdk-python ![GitHub stars](https://img.shields.io/github/stars/amazon-braket/amazon-braket-sdk-python?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/amazon-braket/amazon-braket-sdk-python?style=flat)
+- https://github.com/amazon-braket/amazon-braket-sdk-python ![GitHub stars](https://img.shields.io/github/stars/amazon-braket/amazon-braket-sdk-python?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/amazon-braket/amazon-braket-sdk-python?style=flat)
 
 ### TKET
 Quantinuum のハードウェア非依存な量子コンパイラ(C++ コア、Python API の pytket)。回路最適化パスと多数のバックエンドを提供。
@@ -71,10 +71,18 @@ Quantinuum のハードウェア非依存な量子コンパイラ(C++ コア、P
 ### pyQuil / Yao.jl / Tequila / qBraid
 Rigetti の Quil ベース Python ライブラリ(pyQuil)；Julia 製の拡張性の高い量子アルゴリズム設計フレームワーク(Yao.jl)；変分アルゴリズム向けの高水準抽象化(Tequila)；SDK 間のトランスパイルを行うプラットフォーム非依存ランタイム(qBraid)。
 
-- https://github.com/rigetti/pyquil ![GitHub stars](https://img.shields.io/github/stars/rigetti/pyquil?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/rigetti/pyquil?style=flat)
+- https://github.com/rigetti/pyquil ![GitHub stars](https://img.shields.io/github/stars/rigetti/pyquil?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/rigetti/pyquil?style=flat)
 - https://github.com/QuantumBFS/Yao.jl ![GitHub stars](https://img.shields.io/github/stars/QuantumBFS/Yao.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F03%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/QuantumBFS/Yao.jl?style=flat)
 - https://github.com/tequilahub/tequila ![GitHub stars](https://img.shields.io/github/stars/tequilahub/tequila?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tequilahub/tequila?style=flat)
 - https://github.com/qBraid/qBraid ![GitHub stars](https://img.shields.io/github/stars/qBraid/qBraid?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qBraid/qBraid?style=flat)
+
+### Qrisp / Guppy / OpenQASM
+型付き量子変数・自動アンコンピュテーション・ブロックエンコーディング/QSVT を備えた高水準 Python 量子アルゴリズムフレームワーク(Qrisp、Eclipse Foundation プロジェクト)；リアルタイム制御フローを持つ Quantinuum の Python ライクな量子・古典プログラミング言語、HUGR 経由でコンパイル(Guppy)；多くの SDK が採用する OpenQASM 3 の言語仕様とリファレンスパーサ(OpenQASM)。
+
+- https://github.com/eclipse-qrisp/Qrisp ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/eclipse-qrisp/Qrisp?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F22-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/eclipse-qrisp/Qrisp?style=flat)
+- https://github.com/Quantinuum/guppylang ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/Quantinuum/guppylang?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F11-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Quantinuum/guppylang?style=flat)
+- https://openqasm.com/
+- https://github.com/openqasm/openqasm ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/openqasm/openqasm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F05%2F15-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/openqasm/openqasm?style=flat)
 
 ---
 
@@ -85,13 +93,13 @@ Rigetti の Quil ベース Python ライブラリ(pyQuil)；Julia 製の拡張�
 ### Qiskit Aer
 現実的なノイズモデル、GPU・MPI に対応した高性能回路シミュレータ。
 
-- https://github.com/Qiskit/qiskit-aer ![GitHub stars](https://img.shields.io/github/stars/Qiskit/qiskit-aer?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Qiskit/qiskit-aer?style=flat)
+- https://github.com/Qiskit/qiskit-aer ![GitHub stars](https://img.shields.io/github/stars/Qiskit/qiskit-aer?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Qiskit/qiskit-aer?style=flat)
 
 ### NVIDIA cuQuantum
 状態ベクトル(cuStateVec)・テンソルネットワーク(cuTensorNet)・密度行列シミュレーション用 GPU ライブラリ。Qiskit Aer、Cirq/qsim、PennyLane、CUDA-Q のバックエンドとして利用。
 
 - https://developer.nvidia.com/cuquantum-sdk
-- https://github.com/NVIDIA/cuQuantum ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/cuQuantum?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/NVIDIA/cuQuantum?style=flat)
+- https://github.com/NVIDIA/cuQuantum ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/cuQuantum?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F12-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/NVIDIA/cuQuantum?style=flat)
 
 ### Qulacs
 日本発(大阪大学・QunaSys 由来)の高速な C++/Python 変分量子回路シミュレータ。
@@ -113,7 +121,7 @@ Python 用量子ツールボックス。開放量子系・マスター方程式�
 ### quimb / ITensors.jl
 量子情報・回路シミュレーション・多体物理(DMRG、MPS、PEPS)向けテンソルネットワークライブラリ。Python(quimb)と Julia(ITensors.jl)。
 
-- https://github.com/jcmgray/quimb ![GitHub stars](https://img.shields.io/github/stars/jcmgray/quimb?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F08%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jcmgray/quimb?style=flat)
+- https://github.com/jcmgray/quimb ![GitHub stars](https://img.shields.io/github/stars/jcmgray/quimb?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jcmgray/quimb?style=flat)
 - https://github.com/ITensor/ITensors.jl ![GitHub stars](https://img.shields.io/github/stars/ITensor/ITensors.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ITensor/ITensors.jl?style=flat)
 
 ---
@@ -146,7 +154,7 @@ Unitary Foundation によるエラー緩和ツールキット(ゼロノイズ外
 組合せ最適化(スケジューリング、配送経路、設計最適化)向けの QUBO / イジング定式化、量子アニーラ、量子インスパイアドソルバ。
 
 ### D-Wave Ocean SDK
-問題の定式化(BQM/CQM、dimod)と、D-Wave の量子アニーラ・ハイブリッドソルバ・古典サンプラでの求解を行う Python ツール群。
+問題の定式化(BQM/CQM、dimod)と、D-Wave の量子アニーラ・ハイブリッドソルバ・古典サンプラでの求解を行う Python ツール群。9.5(2026年9月)からは、ゲート型回路を Python 埋め込み言語 QCDL で記述し Leap 上のデュアルレール・シミュレータで実行する dwave-gate も同梱。
 
 - https://docs.dwavequantum.com/
 - https://github.com/dwavesystems/dwave-ocean-sdk ![GitHub stars](https://img.shields.io/github/stars/dwavesystems/dwave-ocean-sdk?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F15-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/dwavesystems/dwave-ocean-sdk?style=flat)
@@ -174,15 +182,20 @@ Unitary Foundation によるエラー緩和ツールキット(ゼロノイズ外
 - https://github.com/quantumlib/OpenFermion ![GitHub stars](https://img.shields.io/github/stars/quantumlib/OpenFermion?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/quantumlib/OpenFermion?style=flat)
 - https://github.com/qiskit-community/qiskit-nature ![GitHub stars](https://img.shields.io/github/stars/qiskit-community/qiskit-nature?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qiskit-community/qiskit-nature?style=flat)
 
-### Qiskit SQD addon
-サンプリングベース量子対角化(SQD)。ノイズのある量子サンプルを古典計算(しばしば HPC)で後処理し、化学問題の固有値を推定。
+### Qiskit SQD
+サンプリングベース量子対角化(SQD)。ノイズのある量子サンプルを古典計算(しばしば HPC)で後処理し、化学問題の固有値を推定。リポジトリ名は qiskit-addon-sqd から qiskit-sqd に変更。
 
-- https://github.com/Qiskit/qiskit-addon-sqd ![GitHub stars](https://img.shields.io/github/stars/Qiskit/qiskit-addon-sqd?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Qiskit/qiskit-addon-sqd?style=flat)
+- https://github.com/Qiskit/qiskit-sqd ![GitHub stars](https://img.shields.io/github/stars/Qiskit/qiskit-sqd?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Qiskit/qiskit-sqd?style=flat)
 
 ### Qiskit Machine Learning
-量子カーネル・量子ニューラルネットワーク・PyTorch 連携による量子機械学習ライブラリ。
+量子カーネル・量子ニューラルネットワーク・PyTorch 連携による量子機械学習ライブラリ。現在は英国 UKRI-STFC ハートリーセンターが保守(リポジトリは stfc/qiskit-machine-learning に移転)。
 
-- https://github.com/qiskit-community/qiskit-machine-learning ![GitHub stars](https://img.shields.io/github/stars/qiskit-community/qiskit-machine-learning?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F08%2F19-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qiskit-community/qiskit-machine-learning?style=flat)
+- https://github.com/stfc/qiskit-machine-learning ![GitHub stars](https://img.shields.io/github/stars/stfc/qiskit-machine-learning?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F08%2F19-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/stfc/qiskit-machine-learning?style=flat)
+
+### OpenQARP(富士通)
+Open Quantum Application Research Package。状態準備・ユニタリ合成・位相推定などを再利用可能なブロックとして組み合わせる、量子化学・量子シミュレーション研究向けフレームワーク。2026年9月に富士通がオープンソース化し、アプリケーションのコード量を約7割削減できるとしている。
+
+- https://github.com/OpenQARP/openqarp ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/OpenQARP/openqarp?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OpenQARP/openqarp?style=flat)
 
 ---
 
@@ -193,8 +206,8 @@ Unitary Foundation によるエラー緩和ツールキット(ゼロノイズ外
 ### QRMI / Slurm SPANK plugins
 オンプレミス/クラウドの QPU を扱うベンダー非依存の量子リソース管理インタフェース(QRMI、Rust/Python/C)と、HPC ジョブの一部として量子リソースをスケジュールする Slurm プラグイン。
 
-- https://github.com/qiskit-community/qrmi ![GitHub stars](https://img.shields.io/github/stars/qiskit-community/qrmi?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qiskit-community/qrmi?style=flat)
-- https://github.com/qiskit-community/spank-plugins ![GitHub stars](https://img.shields.io/github/stars/qiskit-community/spank-plugins?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qiskit-community/spank-plugins?style=flat)
+- https://github.com/qiskit-community/qrmi ![GitHub stars](https://img.shields.io/github/stars/qiskit-community/qrmi?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qiskit-community/qrmi?style=flat)
+- https://github.com/qiskit-community/spank-plugins ![GitHub stars](https://img.shields.io/github/stars/qiskit-community/spank-plugins?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qiskit-community/spank-plugins?style=flat)
 
 ### OQTOPUS
 クラウド量子コンピュータを運用するためのオープンソースのソフトウェア基盤(Open Quantum Toolchain for OPerators & USers)。日本(大阪大学ほか)で開発。
@@ -332,6 +345,7 @@ QunaSys による無料の自習教材。量子コンピュータの基礎から
 - [awesome-local-llm](https://github.com/shvyac/awesome-local-llm) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-local-llm?style=flat&label=%E2%AD%90)
 - [awesome-m5stack-arduino](https://github.com/shvyac/awesome-m5stack-arduino) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-m5stack-arduino?style=flat&label=%E2%AD%90)
 - [awesome-map-gis](https://github.com/shvyac/awesome-map-gis) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-map-gis?style=flat&label=%E2%AD%90)
+- [awesome-mcp-ai](https://github.com/shvyac/awesome-mcp-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-mcp-ai?style=flat&label=%E2%AD%90)
 - [awesome-meshless-cae](https://github.com/shvyac/awesome-meshless-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-meshless-cae?style=flat&label=%E2%AD%90)
 - [awesome-online-services](https://github.com/shvyac/awesome-online-services) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-online-services?style=flat&label=%E2%AD%90)
 - [awesome-open-source-solvers](https://github.com/shvyac/awesome-open-source-solvers) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-open-source-solvers?style=flat&label=%E2%AD%90)
